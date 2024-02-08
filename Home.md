@@ -12,7 +12,8 @@ List of texts:
     5. Law of Attraction (series)
 
 Cross-linked topics <br>
-    [[Channeling|Channeling]]
-    [[Fear|Fear]]
+    <ul>
+    <li>[[Channeling|Channeling]]</li>
+    <li>[[Fear|Fear]]</li>
 
 
