@@ -1,7 +1,7 @@
 Violence is considered something to avoid...
 <hr>
 
-A Course in Miracles asserts that any attack is never justified. 
+A Course in Miracles asserts that no attack is ever justified. 
 
 This is consistent with Conversations with God which asserts that Highly Evolved Beings do not watch violent acts for entertainment. 
 
