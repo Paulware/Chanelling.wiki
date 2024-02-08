@@ -18,7 +18,7 @@ Cross-linked topics <br>
     <ul>
        <li>[[Channeling|Channeling]]</li>
        <li>[[Fear|Fear]]</li>
-       <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beinings]]</li>
+       <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beings]]</li>
        <li>[[Meditation|Meditation]]</li>
     </ul>
 
