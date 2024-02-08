@@ -10,7 +10,7 @@ List of texts:
    <li>A Course in Miracles</li>
    <li>Conversations with God (series)</li>
    <li>Law of Attraction (series)</li>
-   <li>Law of One (series)</li>
+   <li>[[Law of One|https://www.llresearch.org/library/the-law-of-one] (free)</li>
    <li>Seth Material (series)</li>
 </ul>
 <hr>
