@@ -12,6 +12,6 @@ List of texts:
     5. Law of Attraction (series)
 
 Cross-linked topics <br>
-    [Channeling](https://github.com/Paulware/Chanelling/wiki/Chanelling)
+    [Channeling](https://github.com/Paulware/Chanelling/wiki/Chaneling)
 
 
