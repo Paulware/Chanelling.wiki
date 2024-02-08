@@ -11,7 +11,7 @@ List of texts:
     4. Law of One (series)
     5. Law of Attraction (series)
 
-Cross-linked topics 
-    [Channeling](https://github.com/Paulware/Chanelling/wiki)
+Cross-linked topics <br>
+    [Channeling](https://github.com/Paulware/Chanelling/wiki/Chanelling)
 
 
