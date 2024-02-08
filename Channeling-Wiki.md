@@ -1,7 +1,8 @@
 Welcome to the Chanelling wiki!
 
-The purpose of the wiki is organize, cross-link, and discuss channeling texts. 
-  The criteria used to add a text to this list, is that every statement in the text must be defensible, and must not contradict any other statement in any other text in the list.
+The purpose of this wiki is organize, cross-link, and discuss channeling texts. 
+  To add a text to this list, every statement in the text must be defensible, and must not contradict any other statement in any other text in the list.
+<p>
   For example Castaneda's work cannot be included because he made the statement: A warrior needs to maintain the attitudes <b>Fear, Respect, Confidence and Alertness</b>.   But A Course in Miracles describes fear as an emotion to avoid. 
 <hr>
 List of texts: 
