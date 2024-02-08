@@ -9,7 +9,7 @@ List of texts:
    <ul>
    <li>A Course in Miracles</li>
    <li>Conversations with God (series)</li>
-   <li>Law of Attraction (Esther Hicks) also described on [[youtube|https://www.llresearch.org/library/the-law-of-one]]</li>
+   <li>Law of Attraction (Esther Hicks) also described on [[youtube|https://www.youtube.com/results?search_query=law+of+attraction]]</li>
    <li>[[Law of One|https://www.llresearch.org/library/the-law-of-one]] (5 books free)</li>
    <li>Seth Material (series)</li>
 </ul>
