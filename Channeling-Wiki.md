@@ -19,6 +19,7 @@ Cross-linked topics <br>
        <li>[[Channeling|Channeling]]</li>
        <li>[[Fear|Fear]]</li>
        <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beings]]</li>
+       <li>[[Healing|Healing]]</li>
        <li>[[Meditation|Meditation]]</li>
        <li>[[Spirit|Spirit]]</li>
        <li>[[Violence|Violence]]</li>
