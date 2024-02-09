@@ -7,4 +7,4 @@ This is consistent with the Law of One, where a highly evolved species (RA), cha
 
 This is consistent with Seth Material, as Seth is a 5th dimensional being as described in The Early Sessions, Book 1, who attempts to explain the nature of our reality.
 
-[[home|Chaneling-Wiki]]
+[[home|Channeling-Wiki]]
