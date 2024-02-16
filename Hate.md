@@ -1,0 +1,3 @@
+Hate makes us small...
+<hr>
+ACIM, [[reference| https://acim.org/acim/chapter-30/freedom-of-will/en/s/335]] : <i>it is not your will to hate and be a prisoner to fear, a slave to death, a little creature with a little life.</i>
