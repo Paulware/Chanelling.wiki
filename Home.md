@@ -1,3 +1,3 @@
 Welcome to the Chanelling wiki!
 
-[[start|Chanelling-Wiki]]
+[[start|(https://github.com/Paulware/Chanelling/wiki/Channeling-Wiki)]]
