@@ -27,7 +27,7 @@ Cross-linked topics <br>
        <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beings]]</li>
        <li>[[Healing|Healing]]</li>
        <li>[[Meditation|Meditation]]</li>
-       <li>[[Separationo Illusion|Separation Illusion]]</li>
+       <li>[[Separation Illusion|Separation Illusion]]</li>
        <li>[[Spirit|Spirit]]</li>
        <li>[[Violence|Violence]]</li>
     </ul>
