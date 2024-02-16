@@ -1,4 +1,4 @@
-It seems that we can get positive guidance from wiser creatures.
+Getting positive guidance from wiser creatures.
 <hr>
 
 The latest Conversations with God book 4, Awaken the Species, states that we should seek out the wisdom of Highly Evolved Species.
