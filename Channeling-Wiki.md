@@ -8,7 +8,7 @@ The purpose of this wiki is organize, cross-link, and discuss channeling texts.
   To add a text to this list, every statement in the text must be defensible, and must not contradict any other statement in any other text in the list.
 <p>
   For example Castaneda's work cannot be included because firstly he never pretended to be channeling another entity, and secondly, he made the statement: A warrior needs to maintain the attitudes <b>Fear, Respect, Confidence and Alertness</b>.   But A Course in Miracles describes fear as an emotion to avoid. <br><br>
-&nbsp;&nbsp;Similarly, the bible cannot be included included Lev. 24:19–21 which states: "And a man who injures his countryman – as he has done, so it shall be done to him [namely,] fracture under/for fracture, <b>eye under/for eye, tooth under/for tooth</b>. Just as another person has received injury from him, so it will be given to him.".   This is not consistent with A Course in Miracles which states: "attack is never justified".
+&nbsp;&nbsp;Similarly, the bible cannot be included included Lev. 24:19–21 which states: <i>"And a man who injures his countryman – as he has done, so it shall be done to him [namely,] fracture under/for fracture, <b>eye under/for eye, tooth under/for tooth</b>. Just as another person has received injury from him, so it will be given to him."</i>   This is not consistent with A Course in Miracles which states: "attack is never justified".
 <hr>
 List of texts: 
    <ul>
