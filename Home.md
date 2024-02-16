@@ -1,3 +1,3 @@
 Welcome to the Chanelling wiki!
 
-[[start|Channeling Wiki)]]
+[[start|Channeling Wiki]]
