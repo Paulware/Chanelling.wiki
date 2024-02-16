@@ -1,4 +1,4 @@
 Einstein [[described|https://www.partnersinhealingpsychotherapy.com/uncategorized/greatest-illusion-world-illusion-separation-albert-einstein/]] this as the "greatest illusion"
 <hr>
-RA [[describes|https://www.lawofone.info/s/46#16]] 2 life paths: <b>love and and acceptance</b> or <b>separation and control</b><br>
+RA [[describes|https://www.lawofone.info/s/46#16]] 2 life paths: <ol><li>love and acceptance</li><li>separation and control</li></ol><br>
 <i>This experience in your density may be loved and accepted, or it may be controlled. These are the two paths. When neither path is chosen, the catalyst fails in its design, and the entity proceeds until catalyst strikes it which causes it to form a bias towards acceptance and love or separation and control.</i>
