@@ -25,6 +25,7 @@ Cross-linked topics <br>
     <ul>
        <li>[[Body|Body]]</li>
        <li>[[Channeling|Channeling]]</li>
+       <li>[[Competition|Competition]]</li>
        <li>[[Desire|Desire]]</li>
        <li>[[Fear|Fear]]</li>
        <li>[[Hate|Hate]]</li>
