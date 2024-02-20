@@ -1,7 +1,10 @@
 Getting positive guidance from wiser creatures...
 <hr>
 
-The latest Conversations with God book 4, Awaken the Species, states that we should seek out the wisdom of Highly Evolved Species.
+The latest Conversations with God book 4, Awaken the Species, states that we should seek out the wisdom of Highly Evolved Species.<br>
+On page 62 it states: <br>
+<i>Highly Evolved Beings are choosing to experience and express themselves not as The Seeker, but as The Answer</i>
+<br>
 
 This is consistent with the Law of One, where a highly evolved species (RA), channels their insight into human development and evolution.
 
