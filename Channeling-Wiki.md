@@ -25,6 +25,7 @@ Cross-linked topics <br>
     <ul>
        <li>[[Body|Body]]</li>
        <li>[[Channeling|Channeling]]</li>
+       <li>[[Desire|Desire]]</li>
        <li>[[Fear|Fear]]</li>
        <li>[[Hate|Hate]]</li>
        <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beings]]</li>
