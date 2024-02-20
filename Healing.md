@@ -6,4 +6,4 @@ Mentioned in ACIM, page 218<br>
 This is consistent with the Law of One ([[reference|https://www.lawofone.info/s/12#31]]) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;<i>The solution to healing in this case is action that puts into practice the peaceful understanding, in humility-distortion, that the entity is one with the Creator, therefore perfected and not separate. In each case of what you would call ill health, one or more of these energy centers is blocked. The intelligence of the mind/body/spirit complex needs, then, to be alerted either by the self as healer or by the catalyst of another healer, as we have said before.</i>
 <br><br>
-&nbsp;&nbsp;Esther Hicks on [[healing|youtube.com/watch?v=7cv9dDnMld4]]
+&nbsp;&nbsp;Esther Hicks on [[healing|https://www.youtube.com/watch?v=7cv9dDnMld4]]
