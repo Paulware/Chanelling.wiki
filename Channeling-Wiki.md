@@ -1,6 +1,6 @@
 Welcome to the Channeling wiki!
 
-Why does channeling matter?  A quick inventory of todays society is a glaring indictment of human's philosophy.   Violence, hatred, and the subjugation of minorities is the result.   No human that has yet come up with a philosophy that is all-inclusive, fair, and aligned with spiritual truths.   To discover this one has to look beyond the sphere of 3-dimensional .creatures.
+Why does channeling matter?  A quick inventory of todays society is a glaring indictment of human philosophy.   Violence, hatred, and the subjugation of minorities is the result.   No human that has yet come up with a philosophy that is all-inclusive, fair, and aligned with spiritual truths.   To discover this one has to look beyond the sphere of 3-dimensional .creatures.
 
 Channeling is exactly that.  A channel can somehow align with more evolved creatures, creatures who are interested in guiding us towards truth, harmony and happiness.  It is not difficult finding these texts, one just needs an open mind and a simple method to determine if the text is consistent with spiritual truths.
 
