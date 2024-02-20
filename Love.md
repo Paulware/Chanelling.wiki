@@ -1,8 +1,8 @@
 A good thing....
 <hr>
 Conversations with God, Book 4, page 77<br>
-<i>An awakened species experiences and expresses unconditional love for everyone</i>
+&nbsp;&nbsp;<i>An awakened species experiences and expresses unconditional love for everyone</i>
 <p>
 
 ACIM, page 247<br>
-<i>  I have said you have but two emotions, love and fear. One is changeless but contiually exchanged, being offered by the eternal to the eternal. In this exchange it is extended, for it increases as it is given. The other has many forms, for the content of individual illusions differs greatly. Yet they have one thing in common; they are all insane. They are mod eof sights that are not seen, and sounds that are not heard. They make up a private that cannot be shared. For they are meaningful only to their maker, and so they have no meaning at all. In this world their maker moves alone, for only he perceives them.</i>
+&nbsp;&nbsp;<i>you have but two emotions, love and fear. One is changeless but contiually exchanged, being offered by the eternal to the eternal. In this exchange it is extended, for it increases as it is given. The other has many forms, for the content of individual illusions differs greatly. Yet they have one thing in common; they are all insane. They are mod eof sights that are not seen, and sounds that are not heard. They make up a private that cannot be shared. For they are meaningful only to their maker, and so they have no meaning at all. In this world their maker moves alone, for only he perceives them.</i>
