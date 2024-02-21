@@ -4,7 +4,7 @@ Why does channeling matter?  A quick inventory of todays society is a glaring in
 
 Channeling is exactly that.  A channel has somehow aligned with more evolved creatures, creatures who are interested in guiding us towards truth, harmony and happiness.  It is not difficult finding these texts, one just needs an open mind and a simple method to determine if the text is consistent with other vetted texts.  
 
-I started this journey with 1 text: A Course in Miracles.  All other texts I added must be internally consistent and in harmony with all other previous texts.  In quick succession, I added Conversations with God, The Seth Material,  Esther Hicks work and the Law of One.
+Starting with A Course in Miracles.  Other texts were compared against it, and added if their statements were in accordance with the statements found in A Course in Miracles.  This then expanded the set of statements which were then compared against the next text, and so on until 5 channeled texts were found to be internally consistent and in harmony with all other texts.  After A Course in Miracles, I added Conversations with God, The Seth Material,  Esther Hicks work and the Law of One.
 
 <p>  
   Some texts were rejected.  For example Castaneda's work cannot be included because firstly he never pretended to be channeling,  and secondly, he made the statement: A warrior needs to maintain the attitudes <b>Fear, Respect, Confidence and Alertness</b>.   But A Course in Miracles describes fear as an emotion to avoid. <br><br>
@@ -37,6 +37,7 @@ Cross-linked topics <br>
        <li>[[Reincarnation|Reincarnation]]</li>
        <li>[[Separation Illusion|Separation Illusion]]</li>
        <li>[[Spirit|Spirit]]</li>
+       <li>[[Truth|Truth]]</li>
        <li>[[Violence|Violence]]</li>
     </ul>
 
