@@ -4,3 +4,9 @@ ACIM page 241: <br>
 ACIM<br>
 &nbsp;&nbsp;“Do you prefer that you be right or happy?” (T-29.VII.1:9).
 <p>
+
+Esther Hicks:<br>
+&nbsp;&nbsp;<i>“Hard work is not the path to Well- Being. Feeling good is the path to Well-Being. You don't create through action; you create through vibration. And then, your vibration calls action from you.”</i><br>
+<p>
+
+
