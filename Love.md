@@ -8,6 +8,6 @@ Conversations with God, Book 4, page 94<br>
 <p>
 
 ACIM, page xi<br>
-&nbsp;&nbsp;<i>We "love" another in order to get something ourselves. That, in fact, passes for love in the dream world. There can be no greater mistake than that, for love is incapable of asking for anything.</i>
+&nbsp;&nbsp;<i>We "love" another in order to get something ourselves. That, in fact, passes for love in the dream world. There can be no greater mistake than that, for love is incapable of asking for anything.</i><br>
 ACIM, page 247<br>
 &nbsp;&nbsp;<i>you have but two emotions, love and fear. One is changeless but contiually exchanged, being offered by the eternal to the eternal. In this exchange it is extended, for it increases as it is given. The other has many forms, for the content of individual illusions differs greatly. Yet they have one thing in common; they are all insane. They are mod eof sights that are not seen, and sounds that are not heard. They make up a private that cannot be shared. For they are meaningful only to their maker, and so they have no meaning at all. In this world their maker moves alone, for only he perceives them.</i>
