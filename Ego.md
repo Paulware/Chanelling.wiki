@@ -1,0 +1,7 @@
+Not good, but necessary...
+<hr>
+ACIM page 125: <br>
+&nbsp;&nbsp;<i>It (the ego) wants no part of truth, because the ego itself is not true. If truth is total, the untrue cannot exist. Commitment to either must be total; they cannot coexist in your mind without splitting it. If they cannot coexist in peace, and if you want peace, you must give up the idea of conflict entirely and for all time. This requires vigilance only as long as you do not recognize what is true.</i>
+<p>
+Seth mentions that the ego is necessary to exist in our dimension<br>
+<p>
