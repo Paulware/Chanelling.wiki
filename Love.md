@@ -2,6 +2,9 @@ A good thing....
 <hr>
 Conversations with God, Book 4, page 77<br>
 &nbsp;&nbsp;<i>An awakened species experiences and expresses unconditional love for everyone</i>
+Conversations with God, Book 4, page 94<br>
+&nbsp;&nbsp;<i>The unity of the universe is God's expression of Divine Love for all of life in all of its forms.</i>
+
 <p>
 
 ACIM, page 247<br>
