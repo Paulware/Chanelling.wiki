@@ -1,7 +1,8 @@
 A good thing....
 <hr>
 Conversations with God, Book 4, page 93: <br>
-&nbsp;&nbsp;<i>An awakened species is incapable of lying, given its combined intention.  Its members have learned that self-deceit and deceit of others is utterly non-productive, moving them away from, rather than toward, their jointly held desires and intentions.</i>
+&nbsp;&nbsp;<i>An awakened species is incapable of lying, given its combined intention.  Its members have learned that self-deceit and deceit of others is utterly non-productive, moving them away from, rather than toward, their jointly held desires and intentions.<p>
+&nbsp;&nbsp;It would be virtually impossible for a Highly Evolved Being to communicate an untruth in any event, because its individual vibration would alter in such a way as to make it apparent that what the entity was communicating was not in sync with what it knows and understands</i>
 <p>
 
 A Course in Miracles, page 218: <br>
