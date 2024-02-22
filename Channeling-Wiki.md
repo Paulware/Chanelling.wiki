@@ -18,6 +18,7 @@ List of texts:
    <li>Conversations with God (4 books)</li>
    <li>Law of Attraction (Esther Hicks) also described on [[youtube (free)|https://www.youtube.com/results?search_query=law+of+attraction]]</li>
    <li>[[Law of One|https://www.llresearch.org/library/the-law-of-one]] (5 books <b>free pdfs</b>)</li>
+   <li>Matias De Stefano (On Gaia and Youtube)</li>
    <li>Seth Material (series)</li>
 </ul>
 <hr>
