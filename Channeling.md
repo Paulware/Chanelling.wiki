@@ -13,6 +13,6 @@ This is consistent with Seth Material, as Seth is a 5th dimensional being as des
 <p>
 
 Matias De Stefano talks about it near minute<br>
-[[Near minute 1:23|https://www.youtube.com/watch?v=RxY2LyFJRpA]]
+[[Near minute 1:25|https://www.youtube.com/watch?v=RxY2LyFJRpA]]
 
 [[home|Channeling-Wiki]]
