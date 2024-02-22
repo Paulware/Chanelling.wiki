@@ -9,6 +9,6 @@ This is consistent with the Law of One ([[reference|https://www.lawofone.info/s/
 &nbsp;&nbsp;Esther Hicks on [[healing|https://www.youtube.com/watch?v=7cv9dDnMId4&t=335s]]<br>
 <p>
 
-&nbps;&nbsp;Matias def Stefano on healing [[about 1:47 in|https://www.youtube.com/watch?v=1ezbq2z6ca8&t=4167s]]<br>
+&nbsp;&nbsp;Matias def Stefano on healing [[about 1:47 in|https://www.youtube.com/watch?v=1ezbq2z6ca8&t=4167s]]<br>
 <p>
 
