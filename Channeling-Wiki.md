@@ -12,7 +12,7 @@ Using A Course in Miracles as the baseline or standard, other texts were compare
 
 The purpose of this wiki is to organize, cross-link, and discuss channeled texts. 
 <hr>
-List of texts: 
+List of texts/Sources: 
    <ul>
    <li>A Course in Miracles ([[free|http://christmind.info/t/acimoe#]])</li>
    <li>Conversations with God (4 books)</li>
