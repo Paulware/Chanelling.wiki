@@ -15,3 +15,7 @@ ACIM, page 247<br>
 
 Matias de Stefano describes it on an atomic level:<br>
 &nbsp;&nbsp[[Near 1:08|https://www.youtube.com/watch?v=1ezbq2z6ca8&t=4167s]]<br>
+
+<p>
+Emannuel's Book (page 48) asserts that we need to love ourselves before we can love others:<br>
+<i>How can you feel the love of God is you do not love yourself?  Are they not one and the same thing?</i>
