@@ -1,0 +1,2 @@
+[[Kryon, book 1, page 16|https://archive.org/details/kryontheendtimes00leec/page/16/mode/2up]]<br>
+<i>We are now coming to a fourth level, which has tremendous potential and will be the last.  It is the age of responsibility, or enlightenment.  It is where finally take charge.</i><p>
