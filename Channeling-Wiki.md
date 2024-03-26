@@ -42,6 +42,7 @@ Cross-linked topics <br>
        <li>[[Law of Attraction|Law of Attraction]]</li>
        <li>[[Law of Three|Law of Three]]</li>
        <li>[[Love|Love]]</li>
+       <li>[[Magnetic Poles|Magnetic Poles]]</li>
        <li>[[Meditation|Meditation]]</li>
        <li>[[Purpose of Life|Purpose of Life]]</li>
        <li>[[Reincarnation|Reincarnation]]</li>
