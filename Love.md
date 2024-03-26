@@ -27,5 +27,9 @@ Love others as you love yourself<br>
 (you certainly can't love any more than that)<br>
 because love is love<br>
 And once it's there<br>
-it spreads out evenly in all directions.</i>
+it spreads out evenly in all directions.</i><p>
+
+Emmanuel's Book (page 201)<br>
+<i>One does not receive an ounce more<br>
+than one gives</i>
 
