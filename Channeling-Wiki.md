@@ -51,6 +51,7 @@ Cross-linked topics <br>
        <li>[[Reincarnation|Reincarnation]]</li>
        <li>[[Separation Illusion|Separation Illusion]]</li>
        <li>[[Spirit|Spirit]]</li>
+       <li>[[Suicide|Suicide]]</li>
        <li>[[Truth|Truth]]</li>
        <li>[[Unity|Unity]]</li>
        <li>[[Vanity|Vanity]]</li>
