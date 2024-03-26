@@ -9,3 +9,5 @@ This is consistent with RA, The Law of One, describing the benefits of meditatio
 
 A Course in Miracles, page 254: <br>
 &nbsp;&nbsp;<i>Sit quietly and look upon the world you see, and tell yourself: "The real world is not like this. It has no buildings and there are no streets where people walk alone and separate. There are no stores where people buy an endless list of things they do not need. It is not lit with artificial light, and night comes not upon it. There is no day that brightens and grows dim. There is no loss. Nothing is there but shines, and shines forever.</i>
+<p>
+Emmanuel's Book (page 64): <i>Meditation is a path that will help you release the treasures of self-love that rest deep within you.</i>
