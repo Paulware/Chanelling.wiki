@@ -34,6 +34,7 @@ Cross-linked topics <br>
        <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beings]]</li>
        <li>[[Healing|Healing]]</li>
        <li>[[Health|Health]]</li>
+       <li>[[Inner Guidance|Inner Guidance]]</li>
        <li>[[Love|Love]]</li>
        <li>[[Meditation|Meditation]]</li>
        <li>[[Reincarnation|Reincarnation]]</li>
