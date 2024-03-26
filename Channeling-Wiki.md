@@ -38,6 +38,7 @@ Cross-linked topics <br>
        <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beings]]</li>
        <li>[[Healing|Healing]]</li>
        <li>[[Health|Health]]</li>
+       <li>[[Holocaust|Holocaust]]</li>
        <li>[[Inner Guidance|Inner Guidance]]</li>
        <li>[[Inner Self|Inner Self]]</li>  
        <li>[[Law of Attraction|Law of Attraction]]</li>
