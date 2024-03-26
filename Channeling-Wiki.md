@@ -47,6 +47,7 @@ Cross-linked topics <br>
        <li>[[Inner Self|Inner Self]]</li>
        <li>[[Killing|Killing]]</li>  
        <li>[[Law of Attraction|Law of Attraction]]</li>
+       <li>[[Law of Three|Law of Three]]</li>
        <li>[[Love|Love]]</li>
        <li>[[Meditation|Meditation]]</li>
        <li>[[Reincarnation|Reincarnation]]</li>
