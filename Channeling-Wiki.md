@@ -36,7 +36,8 @@ Cross-linked topics <br>
        <li>[[Healing|Healing]]</li>
        <li>[[Health|Health]]</li>
        <li>[[Inner Guidance|Inner Guidance]]</li>
-       <li>[[Inner Self|Inner Self]]</li>
+       <li>[[Inner Self|Inner Self]]</li>  
+       <li>[[Law of Attraction|Law of Attraction]]</li>
        <li>[[Love|Love]]</li>
        <li>[[Meditation|Meditation]]</li>
        <li>[[Reincarnation|Reincarnation]]</li>
