@@ -16,7 +16,7 @@ List of texts/Sources:
    <ul>
    <li>A Course in Miracles ([[free|http://christmind.info/t/acimoe#]])</li>
    <li>Conversations with God (4 books)</li>
-   <li>Emmanuel's Books (Pat Rodegast) 4 books</li>
+   <li>Emmanuel's Books (Pat Rodegast) 4 books ([[Emanuel's Book|https://www.amazon.com/Emmanuels-Book-Manual-Living-Comfortably/dp/0553343874/ref=sr_1_1?crid=28QX61LGUCQPT&dib=eyJ2IjoiMSJ9.kCwzzAYpaQA7nswKJXbPLVPjXPO62R5RF6Euai4KqyW_P_2Xo6w-vjdUWVSGlqpQzh3SFXz9BMXPYuwHGIDhu0JksYwY6vm4CjDoxzGCbMcY0RkMbm-HJKwTmuWUHpVczZZLtKNldstuy9BT2VuuOXAhgIc47OnRPSQ9JmN3ZHUPjiEfR3IRUYE0f_ZZ19doGgXf6ZWBxS2dpQ3csqvCROyB9EJMfuKSTaugzQeiLxo.pELN67pFLjFutBRvt2ybR454ebnEYl4reGykF1HZOgc&dib_tag=se&keywords=emmanuel%27s+book&qid=1711420419&sprefix=emmanuel%27s+boo%2Caps%2C134&sr=8-1]]</li>
    <li>Law of Attraction (Esther Hicks) also described on [[youtube (free)|https://www.youtube.com/results?search_query=law+of+attraction]]</li>
    <li>[[Law of One|https://www.llresearch.org/library/the-law-of-one]] (5 books <b>free pdfs</b>)</li>
    <li>Matias De Stefano (On Gaia and Youtube)</li>
