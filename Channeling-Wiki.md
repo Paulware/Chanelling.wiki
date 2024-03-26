@@ -44,7 +44,8 @@ Cross-linked topics <br>
        <li>[[Illness|Illness]]</li>
        <li>[[Insanity|Insanity]]</li>
        <li>[[Inner Guidance|Inner Guidance]]</li>
-       <li>[[Inner Self|Inner Self]]</li>  
+       <li>[[Inner Self|Inner Self]]</li>
+       <li>[[Killing|Killing]]</li>  
        <li>[[Law of Attraction|Law of Attraction]]</li>
        <li>[[Love|Love]]</li>
        <li>[[Meditation|Meditation]]</li>
