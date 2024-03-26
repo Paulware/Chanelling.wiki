@@ -16,4 +16,10 @@ is to find Truth<br>
 and then to return to Truth wiser<br>
 and better equipped to serve it<br>
 and ultimately to be it.</i>
+<p>
+Emmanuel's Book (page 143)<br>
+<i>Your final incarnation is neat and tidy.<br>
+All the strings are tied.<br>
+All the corners are dusted.<br>
+All the things are folded and put away.</i>
 
