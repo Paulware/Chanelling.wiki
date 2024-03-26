@@ -1,0 +1,1 @@
+Esther Hicks: The inner-self is always content.
