@@ -33,3 +33,6 @@ Emmanuel's Book (page 201)<br>
 <i>One does not receive an ounce more<br>
 than one gives</i>
 
+[[Kryon, book 1, page 27|https://archive.org/details/kryontheendtimes00leec/page/26/mode/2up]]<br>
+<i>LOVE IS POWER!</i>
+
