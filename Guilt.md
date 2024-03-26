@@ -1,0 +1,1 @@
+Emmanuel's Book (page 103):<i>The most destructive, the most useless, the most stagnant energy of all is guilt.  It means nothing and glues all things to a stop</i>
