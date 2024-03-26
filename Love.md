@@ -17,5 +17,15 @@ Matias de Stefano describes it on an atomic level:<br>
 &nbsp;&nbsp[[Near 1:08|https://www.youtube.com/watch?v=1ezbq2z6ca8&t=4167s]]<br>
 
 <p>
-Emannuel's Book (page 48) asserts that we need to love ourselves before we can love others:<br>
+Emmanuel's Book (page 48) asserts that we need to love ourselves before we can love others:<br>
 <i>How can you feel the love of God is you do not love yourself?  Are they not one and the same thing?</i>
+<br>
+Emmanuel's Book (page 132) asserts that you cannot love others more than you love yourself: <br>
+<i>The ultimate challenge to the illusion is love.<br>
+So love yourself.<br>
+Love others as you love yourself<br>
+(you certainly can't love any more than that)<br>
+because love is love<br>
+And once it's there<br>
+it spreads out evenly in all directions.</i>
+
