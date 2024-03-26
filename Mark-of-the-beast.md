@@ -1,0 +1,4 @@
+[[Kryon, book 1, page 23|https://archive.org/details/kryontheendtimes00leec/page/22/mode/2up]]<br>
+<i>The "mark" has been equated by humans to everything from your government's assigned work number to the computer code on the packages you purchase in the stores.  Actually it is far more basic than that;  it is the magnetic balance of your cellular biological code (DNA)!  Therefore, all of you who are balanced are neutral.  The ones who are not are "marked" for change (although this can be altered at any time).  The "beast," as it has been called, is the unenlightened self in each of you.  It was called the "beast" because of the potential actions of the unbalanced leaders during the upcoming realignment times...as the "best" among you devouring the peace.  Therefore, the unbalanced have the mark of the potential beast</i>
+<p>
+ 
