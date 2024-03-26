@@ -22,4 +22,7 @@ Emmanuel's Book (page 143)<br>
 All the strings are tied.<br>
 All the corners are dusted.<br>
 All the things are folded and put away.</i>
-
+<p>
+[[Kryon, book 1, page 18|https://archive.org/details/kryontheendtimes00leec/page/18/mode/2up]]<br>
+<i>All incarnations are as clean slates with a purpose overlay (karma) and various "doors" of action offered during the cycle (contract plan).  The karma may or may not be satisfied.  If it is not, then there will be another opportunity through another expression (incarnation).   An individual may or may not open any of the doors of action offered by the contract;  it is up to the individual, and where her or his growth is at the time.</i>
+<p>
