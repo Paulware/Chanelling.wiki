@@ -32,6 +32,7 @@ Cross-linked topics <br>
        <li>[[Desire|Desire]]</li>
        <li>[[Evil|Evil]]</li>
        <li>[[Fear|Fear]]</li>
+       <li>[[Guilt|Guilt]]</li>
        <li>[[Hate|Hate]]</li>
        <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beings]]</li>
        <li>[[Healing|Healing]]</li>
