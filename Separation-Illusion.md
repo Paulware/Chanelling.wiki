@@ -10,3 +10,10 @@ Einstein [[described|https://www.partnersinhealingpsychotherapy.com/uncategorize
 <p>
 &nbsp;&nbsp;Conversation with God (Conversation with God, Book 4, page 75)  states: <br>
 <i>An awakened species sees the Unity of All Life and lives into it.  Humans in an unawakened state often deny it or ignore it.</i>
+
+<p>
+[[Kryon, book 1, page 16|https://archive.org/details/kryontheendtimes00leec/page/16/mode/2up]]<br>
+<i>Humans have always searched for God.  This is simply a homesickness that reflects the absence of your connection to communication while you are in lesson.  It is a basic cellular desire, and is global.</i>
+<p>
+
+
