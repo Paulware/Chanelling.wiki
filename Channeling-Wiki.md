@@ -30,6 +30,7 @@ Cross-linked topics <br>
        <li>[[Christ|Christ]]</li>
        <li>[[Competition|Competition]]</li>
        <li>[[Desire|Desire]]</li>
+       <li>[[Evil|Evil]]</li>
        <li>[[Fear|Fear]]</li>
        <li>[[Hate|Hate]]</li>
        <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beings]]</li>
