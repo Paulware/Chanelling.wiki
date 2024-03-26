@@ -1,0 +1,1 @@
+Kryon, <i>Everything is in the now</i> [[reference|https://archive.org/details/kryontheendtimes00leec/page/12/mode/2up]]<br>
