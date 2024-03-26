@@ -9,5 +9,11 @@ This does not directly contradict Seth material, because many things that are un
 &nbsp;&nbsp;Seth makes many references to Janes and Roberts past lives.<p>
 
 <p>
-Emmanuel's Book (page 38) asserts that reincarnation cycles complete when we can truly say "I am one with God"
+Emmanuel's Book (page 38) asserts that reincarnation cycles complete when we can truly say "I am one with God"<p>
+
+Emmanuel's Book (page 139): <i>The purpose of the entire journey<br>
+is to find Truth<br>
+and then to return to Truth wiser<br>
+and better equipped to serve it<br>
+and ultimately to be it.</i>
 
