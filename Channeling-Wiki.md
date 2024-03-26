@@ -40,6 +40,8 @@ Cross-linked topics <br>
        <li>[[Healing|Healing]]</li>
        <li>[[Health|Health]]</li>
        <li>[[Holocaust|Holocaust]]</li>
+       <li>[[Illness|Illness]]</li>
+       <li>[[Insanity|Insanity]]</li>
        <li>[[Inner Guidance|Inner Guidance]]</li>
        <li>[[Inner Self|Inner Self]]</li>  
        <li>[[Law of Attraction|Law of Attraction]]</li>
