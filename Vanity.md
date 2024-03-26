@@ -1,0 +1,2 @@
+Emmanuel's Book (page 105): <i>Once you find that your vanity has become a trap you will begin to let it go for it no longer serves your purpose.  <br>
+But never doubt the value of it.  It is only a misrepresentation of what you are truly seeking.  But then if you will stand and look around you in your world, isn't everything?</i>
