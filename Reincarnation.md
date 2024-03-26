@@ -11,7 +11,7 @@ This does not directly contradict Seth material, because many things that are un
 <p>
 Emmanuel's Book (page 38) asserts that reincarnation cycles complete when we can truly say "I am one with God"<p>
 
-Emmanuel's Book (page 139): <i>The purpose of the entire journey<br>
+Emmanuel's Book (page 139): <br><i>The purpose of the entire journey<br>
 is to find Truth<br>
 and then to return to Truth wiser<br>
 and better equipped to serve it<br>
