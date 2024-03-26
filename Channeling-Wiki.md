@@ -26,6 +26,7 @@ List of texts/Sources:
 <hr>
 Cross-linked topics <br>
     <ul>
+       <li>[[After Death|After Death]]</li>
        <li>[[Body|Body]]</li>
        <li>[[Challenges|Challenges]]</li>
        <li>[[Channeling|Channeling]]</li>
