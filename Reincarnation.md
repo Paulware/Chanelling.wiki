@@ -8,3 +8,6 @@ This does not directly contradict Seth material, because many things that are un
 <p>
 &nbsp;&nbsp;Seth makes many references to Janes and Roberts past lives.<p>
 
+<p>
+Emmanuel's Book (page 38) asserts that reincarnation cycles complete when we can truly say "I am one with God"
+
