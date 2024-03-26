@@ -46,6 +46,7 @@ Cross-linked topics <br>
        <li>[[Separation Illusion|Separation Illusion]]</li>
        <li>[[Spirit|Spirit]]</li>
        <li>[[Truth|Truth]]</li>
+       <li>[[Vanity|Vanity]]</li>
        <li>[[Violence|Violence]]</li>
     </ul>
 
