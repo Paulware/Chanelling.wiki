@@ -7,3 +7,6 @@ This negative association with fear is consistent with A Course in Miracles whic
 
 ACIM, [[page 247| https://acim.org/acim/chapter-13/the-two-emotions/en/s/169]]<br>
 &nbsp;&nbsp;<i>you have but two emotions, love and fear. One is changeless but continually exchanged, being offered by the eternal to the eternal. In this exchange it is extended, for it increases as it is given. The other has many forms, for the content of individual illusions differs greatly. Yet they have one thing in common; they are all insane. They are made of sights that are not seen, and sounds that are not heard. They make up a private that cannot be shared. For they are meaningful only to their maker, and so they have no meaning at all. In this world their maker moves alone, for only he perceives them.</i>
+
+<p>
+Emmanuel's Book (page 107): <i>Fear is one of the major cornerstones of the karmic condition.  It speaks to the distrust of eternal love.</i>
