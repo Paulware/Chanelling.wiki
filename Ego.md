@@ -6,3 +6,5 @@ ACIM page 125: <br>
 
 Seth mentions that the ego is necessary to exist in our dimension<br>
 <p>
+[[Kryon, book1, page 47|https://archive.org/details/kryontheendtimes00leec/page/46/mode/2up]<br>
+<i>Ego displaces love, and if you be become egocentric, then the balance necessary to maintain your status will be lost...You must remain balanced</i><p>
