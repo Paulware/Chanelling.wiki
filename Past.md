@@ -1,0 +1,2 @@
+[[Kryon, page 1, page 49|https://archive.org/details/kryontheendtimes00leec/page/48/mode/2up]]<br>
+<i>Preoccupation with trips into the past are an addiction with negative energies.  These memories are used to bring you to a place of sadness, sorrow, longing and self-indulgence with pity.   They are also used to create feelings of anger and unfulfilled retribution; all negative!  Examine why you keep feelings from your past, and determine if any of this fits you.</i>
