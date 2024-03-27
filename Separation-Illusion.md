@@ -15,5 +15,7 @@ Einstein [[described|https://www.partnersinhealingpsychotherapy.com/uncategorize
 [[Kryon, book 1, page 16|https://archive.org/details/kryontheendtimes00leec/page/16/mode/2up]]<br>
 <i>Humans have always searched for God.  This is simply a homesickness that reflects the absence of your connection to communication while you are in lesson.  It is a basic cellular desire, and is global.</i>
 <p>
+[[The Jeshua Letters, page 91|https://archive.org/details/jeshualettersjou0000hamm/page/90/mode/2up]<br>
+<i>Eventually, nothing satisfies.  Now the ego is on shaky ground for its foundation - Separation - is but the limited thought upon which the entire edifice of all your experience is based, and it too, becomes transparent.</i>
 
 
