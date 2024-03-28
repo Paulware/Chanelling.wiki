@@ -39,3 +39,5 @@ than one gives</i>
 [[Kryon, book 1, page 31|https://archive.org/details/kryontheendtimes00leec/page/30/mode/2up]]<br>
 <i>On a personal level learn to "feel" or experience the Love source at any time you wish.  This is your new right.  It will create the peace you will need to walk through what is to come.  From your awakening in the morning to your retirement at night you can have this with you at all times.   Imagine what this can mean for you!  The more time you spend experiencing this, the easier it will be for you to be a clear channel for our information, for your teaching and prayer and healing.<p>
 
+[[Kryon, book 1, page 139|https://archive.org/details/kryontheendtimes00leec/page/138/mode/2up]]<br>
+<i>No human really has any concept of the real power of the love energy.</i><br>
