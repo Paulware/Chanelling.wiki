@@ -1,5 +1,4 @@
-Meditation is a useful thing....<br>
-<hr>
+
 Esther Hicks in the Law of Attraction series recommends meditation as a beneficial way to manifest positive outcomes in your life. 
 
 This is consistent with the Seth, The Early Sesssions, Book 1 where Seth recommends "dissociation" and "yoga" as a means to improve energy level and general health.
@@ -15,3 +14,5 @@ Emmanuel's Book (page 64): <i>Meditation is a path that will help you release th
 [[Kryon, book 1, page 136|https://archive.org/details/kryontheendtimes00leec/page/136/mode/2up]]<br>
 <i>Metaphysicians believe that the mechanics of meditation, prayer and love are universal, and work <b>no matter who you are.</b>  That's why <b>most</b> of the other spiritual belief systems of the world regularly "hook in" to so many of the benefits of their works, such as instant, positive results from prayer, as well as remarkable healing and success.   Many miracles are seen daily in the third world (unreported and unknown to the first world) through a regular practice of prayer and meditation.  Holy Men are alive today that are helping people to see the power in themselves, their meetings regularly resulting in dozens of healings.</i><p>
 
+[[Kryon, book 1, page 139|https://archive.org/details/kryontheendtimes00leec/page/138/mode/2up]]<br>
+<i>Metaphysicians rely on <b>meditation</b>.  Meditation is simply prayer - while listening instead of speaking - and nothing more.  It is spooky or strange, and it isn't necessary to be in the lotus position or hum strange noises while you do it.  Meditation is where you receive power, intuitive information and direction.  Metaphysicians also believe very strongly in prayer (speaking, worship and dialogue), used basically for helping others.  They believe Spirit (The Holy Spirit) is the voice of the collective God, and that it is just as powerful today as ever, and it will provide good information as it is supposed to be provided</i>
