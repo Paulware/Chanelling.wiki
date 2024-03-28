@@ -46,6 +46,7 @@ Cross-linked topics <br>
        <li>[[Mark of the beast|Mark of the beast]]</li>
        <li>[[Magnetic Poles|Magnetic Poles]]</li>
        <li>[[Meditation|Meditation]]</li>
+       <li>[[Metaphysician|Metaphysician]]</li>
        <li>[[Past|Past]]</li>
        <li>[[Purpose of Life|Purpose of Life]]</li>
        <li>[[Reincarnation|Reincarnation]]</li>
