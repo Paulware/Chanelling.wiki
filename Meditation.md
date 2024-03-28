@@ -11,3 +11,7 @@ A Course in Miracles, page 254: <br>
 &nbsp;&nbsp;<i>Sit quietly and look upon the world you see, and tell yourself: "The real world is not like this. It has no buildings and there are no streets where people walk alone and separate. There are no stores where people buy an endless list of things they do not need. It is not lit with artificial light, and night comes not upon it. There is no day that brightens and grows dim. There is no loss. Nothing is there but shines, and shines forever.</i>
 <p>
 Emmanuel's Book (page 64): <i>Meditation is a path that will help you release the treasures of self-love that rest deep within you.</i>
+
+[[Kryon, book 1, page 136|https://archive.org/details/kryontheendtimes00leec/page/136/mode/2up]]<br>
+<i>Metaphysicians believe that the mechanics of meditation, prayer and love are universal, and work <b>no matter who you are.</b>  That's why <b>most</b> of the other spiritual belief systems of the world regularly "hook in" to so many of the benefits of their works, such as instant, positive results from prayer, as well as remarkable healing and success.   Many miracles are seen daily in the third world (unreported and unknown to the first world) through a regular practice of prayer and meditation.  Holy Men are alive today that are helping people to see the power in themselves, their meetings regularly resulting in dozens of healings.</i><p>
+
