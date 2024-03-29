@@ -59,6 +59,7 @@ Cross-linked topics <br>
        <li>[[Separation Illusion|Separation Illusion]]</li>
        <li>[[Spirit|Spirit]]</li>
        <li>[[Suicide|Suicide]]</li>
+       <li>[[Tarot|Tarot]]</li>
        <li>[[Time|Time]]</li>
        <li>[[Truth|Truth]]</li>
        <li>[[Unity|Unity]]</li>
