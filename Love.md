@@ -40,4 +40,8 @@ than one gives</i>
 <i>On a personal level learn to "feel" or experience the Love source at any time you wish.  This is your new right.  It will create the peace you will need to walk through what is to come.  From your awakening in the morning to your retirement at night you can have this with you at all times.   Imagine what this can mean for you!  The more time you spend experiencing this, the easier it will be for you to be a clear channel for our information, for your teaching and prayer and healing.<p>
 
 [[Kryon, book 1, page 139|https://archive.org/details/kryontheendtimes00leec/page/138/mode/2up]]<br>
-<i>No human really has any concept of the real power of the love energy.</i><br>
+<i>No human really has any concept of the real power of the love energy.</i><p>
+
+[[Kryon, book 2, page 14|https://archive.org/details/dontthinklikehum00leec/page/14/mode/2up]]<br>
+<i>Love is the champion of the times.  It is the bond of the Universe, and is the secret of your unified theory.  It is present at the cellular level, ready to be released with appropriate action.  It is unconditional, and is unique.  It provides peace where none existed before.  It provides reset where none was possible before.  It is wise.  It is the sun within the sun, and is of singular source.  There is nothing greater than this.  No evil or negative thing can compare to it, and it is yours for the taking in the new energy.</i><p>
+
