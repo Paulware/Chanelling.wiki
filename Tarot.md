@@ -1,0 +1,2 @@
+[[Kryon, book 2, page 18|https://archive.org/details/dontthinklikehum00leec/page/18/mode/2up]]<br>
+<i>There is real value in learning about Tarot and Rune methods.  These are thermometers of your growth at the moment, and really do reflect accuracy at the highest level when used and interpreted correctly.</i>
