@@ -23,6 +23,7 @@ List of texts/Sources:
 Cross-linked topics <br>
     <ul>
        <li>[[After Death|After Death]]</li>
+       <li>[[Attack|Attack]]</li>
        <li>[[Bible|Bible]]</li>
        <li>[[Body|Body]]</li>
        <li>[[Challenges|Challenges]]</li>
@@ -52,6 +53,7 @@ Cross-linked topics <br>
        <li>[[Meditation|Meditation]]</li>
        <li>[[Metaphysician|Metaphysician]]</li>
        <li>[[Past|Past]]</li>
+       <li>[[Personal Power|Personal Power]]</li>
        <li>[[Purpose of Life|Purpose of Life]]</li>
        <li>[[Reincarnation|Reincarnation]]</li>
        <li>[[Separation Illusion|Separation Illusion]]</li>
