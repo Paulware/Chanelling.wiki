@@ -1,0 +1,4 @@
+Kryon, book 1: <i>Love is Power</i><p>
+
+[[Kryon, book 2, page 13|https://archive.org/details/dontthinklikehum00leec/page/12/mode/2up]]<br>
+<i>Who is this meek person?  This meek person is among the most powerful on the planet.  This meek person is the one who has recognized love as the power source, and creates with it.  She or he changes negative to positive and evil to kindness.  This person has the power to heal individuals, and groups of these people can change the planet itself.  All warriors will pale in comparison to this meek person, for the power of one of these balanced ones will be equal to legions of those without love.</i> 
