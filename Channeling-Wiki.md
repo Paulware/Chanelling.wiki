@@ -17,7 +17,7 @@ List of texts/Sources:
    <li>Law of Attraction (Esther Hicks) also described on [[youtube (free)|https://www.youtube.com/results?search_query=law+of+attraction]]</li>
    <li>[[Law of One|https://www.llresearch.org/library/the-law-of-one]] (5 books <b>free pdfs</b>)</li>
    <li>Matias De Stefano (On Gaia and Youtube)</li>
-   <li>[[Ramtha|https://archive.org/details/beginnersguideto0000ramt]]
+   <li>[[Ramtha|https://archive.org/details/beginnersguideto0000ramt]]</li>
    <li>Jane Roberts, [[Seth Material|https://archive.org/details/sethmaterial0000jane]],[[Seth Speaks|https://archive.org/details/isbn_0553250949]]</li>
 </ul>
 <hr>
