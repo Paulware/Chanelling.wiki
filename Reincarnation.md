@@ -31,3 +31,6 @@ All the things are folded and put away.</i>
 <p>
 [[Kryon, book 1, page 134|https://archive.org/details/kryontheendtimes00leec/page/134/mode/2up]]<br>
 <i>Most Metaphysical people, however, end up believing that they indeed were on Earth, or somewhere else in the universe many times, and that this Earthly life, like each of the others...,are lessons, or tests with a purpose of the eventual elevation of all humanity to a level of enlightenment that will be very God-like in itself, similar to the description found in Revelation 21 in the Holy Bible of the "new heaven and Earth," where at the end of earthly time, we will have the final "marriage of the lamb." (The lamb refers to Jesus as the sacrifice in love that God made in sending Him to Earth to suffer at the hands of men.)  This marriage to the Metaphysician is the graduation from the lessons, the final chapter, and the time where those with enlightened minds actually will have the veil removed while on Earth.  And yes, they will meet Jesus again, and all will recognize each other.   </i>
+<p>
+[[Ramtha, A Beginner's Guide to Creating Reality, page 176|https://archive.org/details/beginnersguideto0000ramt/page/176/mode/2up]]<br>
+<i>How many of you think you have lived two lives?  There is no one in here that has lived two lives.  You have lived thousands of them.</i>
