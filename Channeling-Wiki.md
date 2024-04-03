@@ -2,6 +2,9 @@ Welcome to the Channeling wiki!
 The best introduction is actually from [[Kryon, book1, page 15|https://archive.org/details/kryontheendtimes00leec/page/14/mode/2up]]:<br>
 <i>&nbsp;&nbsp;&nbsp;Many of you are reading this now with the hopes of gleaning something precious, perhaps something meaningful-something that comes from a longing in your soul to know the truth about things.  This is your freshly awakened sense of spirituality:  You recognize that there is something more to life than simply feeding yourself and protecting yourself from perishing (another implant).  Perhaps you have always felt there was something more, but had no idea what it could be.  You are experiencing a gradual change of consciousness, which you have earned, and it is appropriate for your time.  Continue your search.  It will lead to what you really are longing for: peace of mind through the power of Love.<i>
 <p>
+[[Ramtha, A Beginner's Guide to Creating Reality, page 147|https://archive.org/details/beginnersguideto0000ramt/page/146/mode/2up]]<br>
+<i>You are here to grow in knowledge, philosophy, and then in truth.  You are here to live, not be afraid of life.  You are here to use your brain to create thoughts and to conquer your ignorance.</i>
+<p>
 The purpose of this wiki is to organize, cross-link, and discuss channeled texts. 
 <hr>
 List of texts/Sources: 
