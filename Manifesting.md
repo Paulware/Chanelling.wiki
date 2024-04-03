@@ -1,5 +1,4 @@
-How to change your reality
-<hr>
+
 Esther Hicks, Law of Attraction<br>
 &nbsp;&nbsp;[[Manifesting with meditation|https://www.youtube.com/watch?v=rdlUu-bPvuA]]<br>
 <p>
@@ -20,3 +19,5 @@ you many not be sure you want it, it will manifest.<br>
 [[Ramtha, A Beginner's Guide to Creating Reality, page 136|https://archive.org/details/beginnersguideto0000ramt/page/136/mode/2up]]<br>
 <i>There are most of you here that don't believe that you can manifest anything.  You have accepted your lack.  This is going to be contraire to you.  And then the axiom of "believe in yourself and everything is possible," that will come into play.</i>
 <p>
+[[Ramtha, A Beginner's Guide to Creating Reality, page 210|https://archive.org/details/beginnersguideto0000ramt/page/210/mode/2up]]<br>
+<i>...it doesn't do any of you any good to say you want to be wealthy.  If you want to be wealthy, sit down and create a card and a picture of fabulous wealth and focus on it for an hour each day until your focus turns to being it</i>
