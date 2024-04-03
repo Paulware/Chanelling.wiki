@@ -1,5 +1,4 @@
-A good thing....
-<hr>
+
 Conversations with God, Book 4, page 77<br>
 &nbsp;&nbsp;<i>An awakened species experiences and expresses unconditional love for everyone</i><br>
 Conversations with God, Book 4, page 94<br>
@@ -47,3 +46,6 @@ than one gives</i>
 
 [[Ramtha, A Beginner's Guide to Creating Reality, page 112| https://archive.org/details/beginnersguideto0000ramt/page/112/mode/2up]]<br>
 <i>When I learned of the unknown God, and of life is when I began to learn of myself and I began to love myself.  Then I began to love others.</i>
+<p>
+[[Ramtha, A Beginner's Guide to Creating Reality, page 199|https://archive.org/details/beginnersguideto0000ramt/page/198/mode/2up]]<br>
+<i>God is love because God gives you every day of your life and supports you with the energy necessary to create life.  And you have your time and you have your season.  When you can do the same with yourself, then love is born in you.  Don't expect people to love you.  They are incapable of it.  Expect yourself to love you.  And the way you love you is to give to you freedom, peace, and when you take that and give it to yourself, you then usher it to other people.  Give to them.  Give to them.</i>
