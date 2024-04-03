@@ -7,3 +7,6 @@
 [[kryon, book 2, page24|https://archive.org/details/dontthinklikehum00leec/page/24/mode/2up]]<br>
 <i>Picture this: if you could all get together and prove absolutely that you were a piece of God walking the Earth in lesson...in disguise, then we (the Universe) would "turn on the lights" and you would all go home! Class dismissed</i>
 <p>
+[[Ramtha, A Beginner's Guide to Creating Reality, page 116|https://archive.org/details/beginnersguideto0000ramt/page/116/mode/2up]]<br>
+<i>Become you, but know who you are.  Look at your thoughts.  Look at you.  Converse with the wind.  Dance in the moonlight.  Love the dawn.  They will teach you everything there is about life, for they are it and they will live on when all of this dies</i>
+<p>
