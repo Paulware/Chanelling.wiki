@@ -45,3 +45,5 @@ than one gives</i>
 [[Kryon, book 2, page 14|https://archive.org/details/dontthinklikehum00leec/page/14/mode/2up]]<br>
 <i>Love is the champion of the times.  It is the bond of the Universe, and is the secret of your unified theory.  It is present at the cellular level, ready to be released with appropriate action.  It is unconditional, and is unique.  It provides peace where none existed before.  It provides reset where none was possible before.  It is wise.  It is the sun within the sun, and is of singular source.  There is nothing greater than this.  No evil or negative thing can compare to it, and it is yours for the taking in the new energy.</i><p>
 
+[[Ramtha, A Beginner's Guide to Creating Reality, page 112| https://archive.org/details/beginnersguideto0000ramt/page/112/mode/2up]]<br>
+<i>When I learned of the unknown God, and of life is when I began to learn of myself and I began to love myself.  Then I began to love others.</i>
