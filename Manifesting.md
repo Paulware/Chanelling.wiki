@@ -20,4 +20,4 @@ you many not be sure you want it, it will manifest.<br>
 <i>There are most of you here that don't believe that you can manifest anything.  You have accepted your lack.  This is going to be contraire to you.  And then the axiom of "believe in yourself and everything is possible," that will come into play.</i>
 <p>
 [[Ramtha, A Beginner's Guide to Creating Reality, page 210|https://archive.org/details/beginnersguideto0000ramt/page/210/mode/2up]]<br>
-<i>...it doesn't do any of you any good to say you want to be wealthy.  If you want to be wealthy, sit down and create a card and a picture of fabulous wealth and focus on it for an hour each day until your focus turns to being it</i>
+<i>...it doesn't do any of you any good to say you want to be wealthy.  If you want to be wealthy, sit down and create a card and a picture of fabulous wealth and focus on it for an hour each day until your focus turns to being it...the reason it takes so long for most of you?  Because the road is paved with doubt and disbelief.  Now if you can get rid of that, in a moment everything you want will fall right into place.  It takes you that long to make it manifest</i>
