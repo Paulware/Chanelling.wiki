@@ -1,2 +1,5 @@
 [[Kryon, book 1, page 16|https://archive.org/details/kryontheendtimes00leec/page/16/mode/2up]]<br>
 <i>We are now coming to a fourth level, which has tremendous potential and will be the last.  It is the age of responsibility, or enlightenment.  It is where finally take charge.</i><p>
+
+[[Ramtha, A Beginner's Guide to Creating Reality, page 164|https://archive.org/details/beginnersguideto0000ramt/page/164/mode/2up]]<br>
+<i>...where you are sitting is being occupied simultaneously in dimensions by other lifeforms.  And the reason that you can't see them is because they are vibrating or their energy frequency is much more rapid than the one that you are occupying now.  And as far as Earth magnetics at eight hertz, you are vibrating at eight hertz, but a spiritual entity sitting in your midst may be vibrating at three hundred and twenty hertz.  </i>
