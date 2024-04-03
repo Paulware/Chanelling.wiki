@@ -13,3 +13,6 @@ You, yourselves, will evolve<br>
 into beings far more brilliant,<br>
 far more beautiful<br>
 and far wiser.</i>
+<p>
+[[Ramtha, A Beginner's Guide to Creating Reality, page 148|https://archive.org/details/beginnersguideto0000ramt/page/148/mode/2up]]<br>
+<i>What happens when a person becomes enlightened?  They conquer their ignorance...they develop their Spirit rather than their altered ego, their personality, their body, and they work every day in embodiment of that energy.  So what happens to them?  They don't ever really grow old.  They have dynamic energy.  They can create.  And their level of acceptance is extraordinary.  If you ask them do you believe in this, their will always say yes.  They will never say no.  They will say, "I have experienced that already.  I have owned that...I created it as a philosphy, I manifested it as an experience, I experienced it and, boy, was I in trouble.  But after the experience, I know about it.  I have wisdom.  I have truth.</i>  
