@@ -3,6 +3,8 @@ How to change your reality
 Esther Hicks, Law of Attraction<br>
 &nbsp;&nbsp;[[Manifesting with meditation|https://www.youtube.com/watch?v=rdlUu-bPvuA]]<br>
 <p>
+Esther Hicks, To manifest you need to align with your inner self, and your inner self is always content<br>
+<p>
 
 Matias De Stefano (Law of 3 (positive,negative,and neutral), and why Law of Attraction does work for incoherent people)<br>
 &nbsp;&nbsp;[[Three points of manifestation, near 1:00|https://www.youtube.com/watch?v=RxY2LyFJRpA]]<br>
@@ -14,3 +16,7 @@ you many not be sure you want it, it will manifest.<br>
 
 [[Kryon, book 1, page 134|https://archive.org/details/kryontheendtimes00leec/page/134/mode/2up]]<br>
 <i>Metaphysicians also believe we can manifest anything we choose through the power we inherently have as a part of God when we get here (John 1:12 again).  It's back to the lessons, and all people on Earth can "plug in" to the power any time they are ready.</i>
+<p>
+[[Ramtha, A Beginner's Guide to Creating Reality, page 136|https://archive.org/details/beginnersguideto0000ramt/page/136/mode/2up]]<br>
+<i>There are most of you here that don't believe that you can manifest anything.  You have accepted your lack.  This is going to be contraire to you.  And then the axiom of "believe in yourself and everything is possible," that will come into play.</i>
+<p>
