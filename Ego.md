@@ -7,4 +7,9 @@ ACIM page 125: <br>
 Seth mentions that the ego is necessary to exist in our dimension<br>
 <p>
 [[Kryon, book1, page 47|https://archive.org/details/kryontheendtimes00leec/page/46/mode/2up]]<br>
-<i>Ego displaces love, and if you be become egocentric, then the balance necessary to maintain your status will be lost...You must remain balanced</i><p>
+<i>Ego displaces love, and if you be become egocentric, then the balance necessary to maintain your status will be lost...You must remain balanced</i>
+<p>
+[[Ramtha, Last Waltz of the Tyrants, page 9|https://archive.org/details/lastwaltzoftyran0000unse/page/8/mode/2up]]<br>
+<i>When you live through your altered ego, you divide the strength of your divinity.  It takes part of your divinity to keep up the power of keeping up a good face, doing all the right things, saying all the right things, living all the right way.  It takes energy, your life force, to keep up the layers.  And yet, the divinity that is suppressed is the great ego, which is the God Within.  That is the stagnation of the soul that has not evolved for 35,000 years.  It has all gone to keep up the image.</i>
+<p>
+
