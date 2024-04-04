@@ -1,0 +1,3 @@
+[[Ramtha, A Beginner's Guide to Creating Reality, page 269|https://archive.org/details/beginnersguideto0000ramt/page/268/mode/2up]]<br>
+<i>Now don't you get up tomorrow morning without first getting up a little early, going to a quiet place, putting your blindfolds on, and blowing like the wind, and create your day.  Blow into your life power and strength and feel it.  Then focus on something wonderful, perhaps that the day is an adventure and that by the end of the day you will have gained knowledge and will have grown.</i>
+<p>
