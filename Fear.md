@@ -10,3 +10,7 @@ ACIM, [[page 247| https://acim.org/acim/chapter-13/the-two-emotions/en/s/169]]<b
 
 <p>
 Emmanuel's Book (page 107): <i>Fear is one of the major cornerstones of the karmic condition.  It speaks to the distrust of eternal love.</i>
+
+[[Ramtha,Last Waltz of the Tyrants, page 7|https://archive.org/details/lastwaltzoftyran0000unse/page/6/mode/2up]]<br>
+<i>in this ever-evolving universe, there is one species that refuses to evolve; and it does so because of fear.  And that is the human being</i><br>
+<p>
