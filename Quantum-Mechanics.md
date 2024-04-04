@@ -1,0 +1,3 @@
+[[Ramtha, A Beginner's Guide to Creating Reality, page 225|https://archive.org/details/beginnersguideto0000ramt/page/224/mode/2up]]<br>
+<i>what is different in quantum mechanics than in...Sir Isaac Newton's field of reality is that quantum mechanics says...that whatever you think a particle is going to be like, it always is...So they begin to understand then that particle behavior had absolutely everything to do with the Observer.</i><br>
+<p>
