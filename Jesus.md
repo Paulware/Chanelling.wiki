@@ -1,3 +1,5 @@
 [[Ramtha, A Beginner's Guide to Creating Reality, page 184|https://archive.org/details/beginnersguideto0000ramt/page/184/mode/2up]]<br>
 <i>Who is a Christ?  One who finishes the timeline and goes home</i>
 <p>
+[[Ramtha, A Beginner's Guide to Creating Reality, page 235|https://archive.org/details/beginnersguideto0000ramt/page/234/mode/2up]]<br>
+<i>It is not that Jesus is going to save your life but rather that he was a master who demonstrated the power of God in man and that if anyone had the eyes to see it, then they would understand.  And if anyone had the ears to hear the message, they were offered the message, and they had to be simple enough to understand the transmutation of the human Spirit into eternity, and it was demonstrated.  And it wasn't demonstrated just with him.  It has been demonstrated throughout the eons in every culture because people soon forget.</i>
