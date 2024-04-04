@@ -25,3 +25,6 @@ you many not be sure you want it, it will manifest.<br>
 [[Ramtha, A Beginner's Guide to Creating Reality, page 214|https://archive.org/details/beginnersguideto0000ramt/page/214/mode/2up]]<br>
 <i>You can never manifest anything unless you first have the knowledge about it.</i><br>
 <p>
+[[Ramtha, A Beginner's Guide to Creating Reality, page 259|https://archive.org/details/beginnersguideto0000ramt/page/260/mode/2up]]<br>
+<i>The brain is giving you images.  When you decided what you want, you had to make your yellow brain be creative with you...You thought about the image.  You know what else you did?  You judged the image...What if you just created something and didn't judge it at all and said, "This is what I want"...You don't get it...Because it is under analysis.  Even though it is sitting there, it is not permitted to do anything because it is being judged and weighed.  It is being thought about, talked about.  It is never left alone.  As long as it is under analysis, it never manifests.</i><br>
+<p>
