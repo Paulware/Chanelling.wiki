@@ -21,7 +21,7 @@ List of texts/Sources:
    <li>[[Law of One|https://www.llresearch.org/library/the-law-of-one]] (5 books <b>free pdfs</b>)</li>
    <li>Matias De Stefano (On Gaia and Youtube)</li>
    <li>Neville Goddard, [[Imagination Creates Reality|https://archive.org/details/imaginationcreat0000nevi]]</li>
-   <li>[[Ramtha|https://archive.org/details/beginnersguideto0000ramt]]</li>
+   <li>Ramtha, [[A Beginner's Guide to Creating Reality|https://archive.org/details/beginnersguideto0000ramt]],[[Last Waltz of the Tyrants|https://archive.org/details/lastwaltzoftyran0000unse]]</li>
    <li>Jane Roberts, [[Seth Material|https://archive.org/details/sethmaterial0000jane]],[[Seth Speaks|https://archive.org/details/isbn_0553250949]]</li>
 </ul>
 <hr>
