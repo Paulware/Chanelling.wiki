@@ -49,3 +49,7 @@ than one gives</i>
 <p>
 [[Ramtha, A Beginner's Guide to Creating Reality, page 199|https://archive.org/details/beginnersguideto0000ramt/page/198/mode/2up]]<br>
 <i>God is love because God gives you every day of your life and supports you with the energy necessary to create life.  And you have your time and you have your season.  When you can do the same with yourself, then love is born in you.  Don't expect people to love you.  They are incapable of it.  Expect yourself to love you.  And the way you love you is to give to you freedom, peace, and when you take that and give it to yourself, you then usher it to other people.  Give to them.  Give to them.</i>
+<p>
+[[Solara, 11:11:inside the doorway, page 35|https://archive.org/details/1111insidedoorwa0000sola/page/34/mode/2up]]<br>
+<i>...develop your self esteem, for we must love and honor ourselves before we are ready to receive love.  And we must learn to give and receive love before we can become embodiments of love</i>
+<p>
