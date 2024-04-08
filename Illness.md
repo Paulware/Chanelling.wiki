@@ -20,4 +20,5 @@ a thing of no moment.</i>
 [[Ramtha, A Beginner's Guide to Creating Reality, page 213|https://archive.org/details/beginnersguideto0000ramt/page/212/mode/2up]]<br>
 <i>the same energy that causes destruction can release the destruction the moment the mind releases the focus on it.  When the mind changes its mind, the energy falls apart and reconvenes as radiant health</i><br>
 <p>
-
+[[Solara, 11:11: inside the doorway, page 40|https://archive.org/details/1111insidedoorwa0000sola/page/40/mode/2up]]<br>
+<i>Often when we are undergoing a period of intense restructurization, we will find that we develop colds or the flu.  This serves to lesson our physical activities and keep us quiet so we can better assimilate the incoming changes.</i>
