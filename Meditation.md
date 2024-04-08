@@ -1,5 +1,6 @@
 
-Esther Hicks in the Law of Attraction series recommends meditation as a beneficial way to manifest positive outcomes in your life. 
+Esther Hicks in the [[Law of Attraction|Law of Attraction]] series recommends meditation as a beneficial way to manifest positive outcomes in your life.
+<p> 
 [[Esther Hicks, Ask your InnerBeing for Directions and Then watch what happens|https://www.youtube.com/watch?v=uRwaiZrXW18]]<br>
 <i>When you quiet your mind, your vibration increases</i>
 
