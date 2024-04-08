@@ -1,5 +1,7 @@
 
 Esther Hicks in the Law of Attraction series recommends meditation as a beneficial way to manifest positive outcomes in your life. 
+[Esther Hicks, Ask your InnerBeing for Directions and Then watch what happens|youtube.com/watch?v=uRwaiZrXW18]]<br>
+<i>When you quiet your mind, your vibration increases</i>
 
 This is consistent with the Seth, The Early Sesssions, Book 1 where Seth recommends "dissociation" and "yoga" as a means to improve energy level and general health.
 
@@ -23,3 +25,5 @@ Emmanuel's Book (page 64): <i>Meditation is a path that will help you release th
 [[Ramtha, A Beginner's Guide to Creating Reality, page 257|https://archive.org/details/beginnersguideto0000ramt/page/256/mode/2up]]<br>
 <i>whatever sits right here in the frontal lobe...becomes reality because this place above the eyes and the brow, in science it is called the quiet area.  That is the area that all those who are adept at meditation focus on.  That is the area that they turn into.  What this brain puts here becomes law and as an Observer will affect all energy fields, keeping it status quo or changing it. </i><br>
 <p>
+[[Solara, 11:11 inside the doorway, page 34|https://archive.org/details/1111insidedoorwa0000sola/page/34/mode/2up]]<br>
+<i>No matter how busy your life is or how many people you share it with, it is essential to spend some time each day by yourself in silence.  This time can be utilized in meditation, but it doesn't have to be.  Sometimes just sitting silently and staring blankly at the walls can be most beneficial.  This is your time to integrate all that you have taken in.  It is when you can open to inspiration and guidance, when you can reanchor your being on the Template of Oneness.</i>
