@@ -1,4 +1,5 @@
 ACIM<br>
+[[ACIM, Chapter 30|https://acourseinmiraclesnow.com/course-miracles-chapter-30-vi-justification-forgiveness/]]<br>
 <i>Attack is never justified</i><p>
 
 [[Kryon, book 2, page 13|https://archive.org/details/dontthinklikehum00leec/page/12/mode/2up]]<br>
