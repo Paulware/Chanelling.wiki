@@ -1,4 +1,6 @@
-Esther Hicks: What you focus your mind on, you get more of<br>
+Esther Hicks video, near minute 11:35: [[Ask your Inner Being for Directions and Then watch what happens|https://www.youtube.com/watch?v=uRwaiZrXW18]]<br>
+<i>You are a vibrational being, and as you emanate a signal, you will attract like to you</i>
+
 <p>
 Emmanuel's Book (page 69): The more conscious the striving the more rapid the growth.<p>
 
