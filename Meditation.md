@@ -1,6 +1,6 @@
 
 Esther Hicks in the Law of Attraction series recommends meditation as a beneficial way to manifest positive outcomes in your life. 
-[[Esther Hicks, Ask your InnerBeing for Directions and Then watch what happens|youtube.com/watch?v=uRwaiZrXW18]]<br>
+[[Esther Hicks, Ask your InnerBeing for Directions and Then watch what happens|https://www.youtube.com/watch?v=uRwaiZrXW18]]<br>
 <i>When you quiet your mind, your vibration increases</i>
 
 This is consistent with the Seth, The Early Sesssions, Book 1 where Seth recommends "dissociation" and "yoga" as a means to improve energy level and general health.
