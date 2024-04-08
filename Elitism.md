@@ -1,0 +1,2 @@
+[[Ramtha, Last Waltz of the Tyrants, page 103|https://archive.org/details/lastwaltzoftyran0000unse/page/102/mode/2up]]<br>
+<i>Elitism is threatened by your very existence, and it is threatened by the power you could wield, and it is tremendously threatened by the possibility of your enlightenment.</i> 
