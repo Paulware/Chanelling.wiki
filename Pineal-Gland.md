@@ -1,1 +1,1 @@
-[[Decalcify pineal gland|http://youtube.com/watch?v=hQ68B_HI4ek]]
+[[Decalcify pineal gland|https://www.youtube.com/watch?v=hQ68B_Hl4ek&t=274s]]
