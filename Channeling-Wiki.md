@@ -40,7 +40,6 @@ Cross-linked topics <br>
        <li>[[Desire|Desire]]</li>
        <li>[[Evil|Evil]]</li>
        <li>[[Fear|Fear]]</li>
-       <li>[[Fourth Dimension|Fourth Dimension]]</li>
        <li>[[Guilt|Guilt]]</li>
        <li>[[Hate|Hate]]</li>
        <li>[[Harmful Highly Evolved Beings|Harmful Highly Evolved Beings]]</li>
