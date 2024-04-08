@@ -1,0 +1,2 @@
+[[Solara, 11:11: inside the doorway, page 39|https://archive.org/details/1111insidedoorwa0000sola/page/38/mode/2up]]<br>
+<i>Many of us are discovering that we can't see as well as before.  This is because we are moving out of the third dimensional reality.  Actually our True Sight is becoming much keener, enabling us to see into the Invisible.  These symptoms are nothing to fear, they are simply indications of the vast changes we are undergoing in order to move onto a new spiral.</i>
