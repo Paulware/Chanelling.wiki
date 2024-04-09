@@ -53,5 +53,5 @@ than one gives</i>
 [[Solara, 11:11:inside the doorway, page 35|https://archive.org/details/1111insidedoorwa0000sola/page/34/mode/2up]]<br>
 <i>...develop your self esteem, for we must love and honor ourselves before we are ready to receive love.  And we must learn to give and receive love before we can become embodiments of love</i>
 <p>
-[[Matias De Stefano (about 17:20 in)|http://www.youtube.com/watch?v=hZd5A=wDxSM&t=355s]]<br>
+[[Matias De Stefano (about 17:20 in)|https://www.youtube.com/watch?v=hZd5A_wDxSM&t=1043s]]<br>
 <i>Love is the exchange of energy</i>
