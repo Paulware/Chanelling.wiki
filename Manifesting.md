@@ -1,6 +1,7 @@
 [[Esther Hicks, Youtube about 13:06 in|http://youtube.com/watch?v=Y6L7LGqiU-s]]<br>
 1. You only ever wanted something because you thought you would feel better getting it<br>
 2. When you feel better without the item manifesting, you lock it in.  It must happen<br>
+<p>
 Esther Hicks, Law of Attraction<br>
 &nbsp;&nbsp;[[Manifesting with meditation|https://www.youtube.com/watch?v=rdlUu-bPvuA]]<br>
 <p>
