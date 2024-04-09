@@ -9,6 +9,7 @@ The purpose of this wiki is to organize, cross-link, and discuss channeled texts
 <hr>
 List of texts/Sources: 
    <ul>
+   <li>Christina Rice <i>The White Tablets of Melchizedek</i>, <i>Manifestation Mastery</i></li>
    <li>A Course in Miracles ([[free|http://christmind.info/t/acimoe#]])</li>
    <li>Conversations with God (4 books)</li>
    <li>David R Hawkins [[Power vs Force|https://archive.org/details/powervsforcehidd00hawk]]</li>
