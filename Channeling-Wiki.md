@@ -1,5 +1,5 @@
 Welcome to the Channeling wiki!<br>
-  [[Matias De Stefano, about 10 minutes 55 seconds in|http://www.youtube.com/watch?v=hZd5A_wDxSM&t=355s]]
+  [[Matias De Stefano(about 10 minutes 55 seconds in)|http://www.youtube.com/watch?v=hZd5A_wDxSM&t=355s]]
 mentions that everything in the universe has 4 cycles: <br>
   <ol>
    <li>Expression</li>
