@@ -1,10 +1,4 @@
-Reincarnation is a concept that is supported by Seth, and Conversations with god, but ACIM makes a point not to confirm or deny its existence.
-<hr>
-ACIM [[mentions | https://acim.org/acim/manual/is-reincarnation-so/en/s/839]] that is no past or future only now.  So reincarnation is considered "unreal".
-<P>
-This does not directly contradict Seth material, because many things that are unreal can be experienced, such as hatred<p>
-<p>
-&nbsp;&nbsp;Conversations with God, confirms that reincarnation is a thing. 
+Conversations with God, confirms that reincarnation is a thing. 
 <p>
 &nbsp;&nbsp;Seth makes many references to Janes and Roberts past lives.<p>
 
@@ -40,4 +34,7 @@ All the things are folded and put away.</i>
 <p>
 [[Solara, 11:11: inside the doorway, page 42|https://archive.org/details/1111insidedoorwa0000sola/page/42/mode/2up]]<br>
 <i>...we weren't afraid to pick incarnations where we abused power or were victims of abusers of power...we realized that all our experiences upon the Earth would be mere child's play in the illusory drama of duality.  Yet, we also knew well that we would be fulfilling a Higher Purpose by descending into density and transmuting matter.</i>
+<p>
+[[Solara, 11:11: inside the doorway, page 43|https://archive.org/details/1111insidedoorwa0000sola/page/42/mode/2up]]<br>
+The cycle of misusing power on Earth: 1. We incarnate as petty/mean 2. We incarnate as a mean ruler 3. We try to avoid power and incarnate as a humble servant 4. We incarnate as a low-level authority, but then our superiors are removed 5. Reincarnate as a victim multiple times.<br>
 <p>
