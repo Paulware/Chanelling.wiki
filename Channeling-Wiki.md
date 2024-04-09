@@ -1,12 +1,12 @@
 Welcome to the Channeling wiki!<br>
   [[Matias De Stefano(about 10 minutes 55 seconds in)|http://www.youtube.com/watch?v=hZd5A_wDxSM&t=355s]]
-mentions that everything in the universe has 4 cycles: <br>
+mentions that everything in the universe has 4 cycles:
   <ol>
    <li>Expression</li>
    <li>Experimentation</li>
    <li>Integration</li>
    <li>Transcendence</li>
-  <ol>
+  </ol>
 <p>
 &nbsp;&nbsp;My purpose here is to <i>integrate</i> all the channelling that has been recorded in books and videos and create a list of topics which references these sources</i>
 <p>
