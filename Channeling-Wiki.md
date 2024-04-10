@@ -30,7 +30,7 @@ List of texts/Sources:
              [[book4|https://archive.org/details/parablesofkryon0000carr]],
              [[book5|https://archive.org/details/isbn_9781561705528]]</li>
    <li>Law of Attraction (Esther Hicks) also described on [[youtube (free)|https://www.youtube.com/results?search_query=law+of+attraction]]</li>
-   <li>[[Law of One|https://www.llresearch.org/library/the-law-of-one]] , [[book1 pdf|https://assets.llresearch.org/books/the_law_of_one_book_1.pdf]], [[book2 pdf|]], [[book3 pdf|]], [[book4 pdf|]], [[book5 pdf|]]</li>
+   <li>[[Law of One|https://www.llresearch.org/library/the-law-of-one]] , [[book1 pdf|https://assets.llresearch.org/books/the_law_of_one_book_1.pdf]], [[book2 pdf|https://assets.llresearch.org/books/the_law_of_one_book_2.pdf]], [[book3 pdf|https://assets.llresearch.org/books/the_law_of_one_book_3.pdf]], [[book4 pdf|https://assets.llresearch.org/books/the_law_of_one_book_4.pdf]], [[book5 pdf|https://assets.llresearch.org/books/the_law_of_one_book_5.pdf]]</li>
    <li>Matias De Stefano (On Gaia and Youtube)</li>
    <li>Neville Goddard, [[Imagination Creates Reality|https://archive.org/details/imaginationcreat0000nevi]]</li>
    <li>Ramtha, [[A Beginner's Guide to Creating Reality|https://archive.org/details/beginnersguideto0000ramt]],[[Last Waltz of the Tyrants|https://archive.org/details/lastwaltzoftyran0000unse]]</li>
