@@ -13,4 +13,6 @@ Esther Hicks:<br>
 [[Ramtha, A Beginner's Guide to Creating Reality, page 182|https://archive.org/details/beginnersguideto0000ramt/page/182/mode/2up]]<br>
 <i>At this time the reason that you are unhappy with your life is because you are at the end of your ability to dream reality.</i><br>
 <p>
+[[Matias De Stefano, about 1hour 10minutes in|https://www.youtube.com/watch?v=hZd5A_wDxSM&t=355s]]<br>
+<i>When you wake up you need to consciously decide that you will be happy today</i>
 
