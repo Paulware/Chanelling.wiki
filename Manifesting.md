@@ -1,4 +1,4 @@
-[[Matias De Stefano (about 1hour 23min 41 seconds in)|https://www.youtube.com/watch?v=hZd5A_wDxSM&t=355s]] mentions that Law of Attraction only works in accordance with the [[7 Hermetic Principles (page 13) |https://archive.org/details/thekybalionhermeticphilosophybythreeinitiates1912/page/n13/mode/2up]], and that this needs to be mastered before Law of Attraction.  <i>You need to know the cause, vibration, rhythm, etc, of that which you are desiring to manifest</i> 
+[[Matias De Stefano (about 1hour 23min 41 seconds in)|https://www.youtube.com/watch?v=hZd5A_wDxSM&t=355s]] mentions that Law of Attraction only works in accordance with the [[7 Hermetic Principles|https://archive.org/details/thekybalionhermeticphilosophybythreeinitiates1912/page/n13/mode/2up]], and that this needs to be mastered before Law of Attraction will be mastered.  <i>You need to know the cause, vibration, rhythm, etc, of that which you are desiring to manifest</i> 
 
 [[Esther Hicks, Youtube about 13:06 in|http://youtube.com/watch?v=Y6L7LGqiU-s]]<br>
 1. You only ever wanted something because you thought you would feel better getting it<br>
