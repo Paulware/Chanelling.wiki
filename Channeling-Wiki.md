@@ -18,6 +18,7 @@ mentions that everything in the universe has 4 cycles:
 <hr>
 List of texts/Sources: 
    <ul>
+   <li>Burt Goldman [[Quantum Jumping|https://www.youtube.com/watch?v=akNBKtVeqE]]<br></li>
    <li>Christina Rice <i>The White Tablets of Melchizedek</i>, <i>Manifestation Mastery</i></li>
    <li>A Course in Miracles ([[free|http://christmind.info/t/acimoe#]])</li>
    <li>Conversations with God (4 books)</li>
