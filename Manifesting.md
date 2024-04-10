@@ -1,3 +1,6 @@
+Note: 
+   First realize that the law of attraction behaves in accordance with the [[7 Hermetic Principles (page 13) |https://archive.org/details/thekybalionhermeticphilosophybythreeinitiates1912/page/n13/mode/2up]] 
+
 [[Esther Hicks, Youtube about 13:06 in|http://youtube.com/watch?v=Y6L7LGqiU-s]]<br>
 1. You only ever wanted something because you thought you would feel better getting it<br>
 2. When you feel better without the item manifesting, you lock it in.  It must happen<br>
