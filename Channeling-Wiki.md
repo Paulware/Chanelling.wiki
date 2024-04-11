@@ -52,6 +52,7 @@ Cross-linked topics <br>
        <li>[[Christ|Christ]]</li>
        <li>[[Competition|Competition]]</li>
        <li>[[Desire|Desire]]</li>
+       <li>Elizabeth April [[Galactic Federation of Light|https://www.youtube.com/watch?v=xfwMWBKdX4c&t=1288s]]</li>
        <li>[[Evil|Evil]]</li>
        <li>[[Fear|Fear]]</li>
        <li>[[Guilt|Guilt]]</li>
